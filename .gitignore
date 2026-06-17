@@ -1,0 +1,5 @@
+node_modules/
+.env
+notes.txt
+student.js
+server.js
